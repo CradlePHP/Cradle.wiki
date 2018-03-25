@@ -33,6 +33,9 @@ Then go cd `<project folder name>` and run the following and and follow the wiza
 
 ```
 
+$ chmod -R 777 config/admin
+$ chmod -R 777 config/i18n
+$ chmod -R 777 config/schema
 $ bin/cradle install
 $ bin/cradle sql populate
 $ yarn build
