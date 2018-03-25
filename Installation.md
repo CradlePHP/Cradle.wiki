@@ -34,6 +34,7 @@ Then go cd `<project folder name>` and run the following and and follow the wiza
 ```
 
 $ bin/cradle install
+$ bin/cradle sql populate
 $ yarn build
 
 ```
