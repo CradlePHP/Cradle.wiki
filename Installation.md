@@ -33,7 +33,7 @@ Then go cd `<project folder name>` and run the following and and follow the wiza
 
 ```
 
-$ bin/cradll install
+$ bin/cradle install
 $ yarn build
 
 ```
