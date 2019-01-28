@@ -16,10 +16,10 @@
 
 [2.8. Setting up the API](https://github.com/CradlePHP/Cradle/wiki/2.8.-Setting-Up-The-API)
 
-[2.9. Reference: Schema Field Types](https://github.com/CradlePHP/Cradle/wiki/2.9.-Reference:-Schema-Field-Types)
+[2.9. Reference: Field Types](https://github.com/CradlePHP/Cradle/wiki/2.9.-Reference:-Schema-Field-Types)
 
-[2.10. Reference: Schema Validation Types](https://github.com/CradlePHP/Cradle/wiki/2.10.-Reference:-Schema-Validation-Types)
+[2.10. Reference: Validation Types](https://github.com/CradlePHP/Cradle/wiki/2.10.-Reference:-Schema-Validation-Types)
 
-[2.11. Reference: Schema Format Types](https://github.com/CradlePHP/Cradle/wiki/2.11.-Reference:-Schema-Format-Types)
+[2.11. Reference: Format Types](https://github.com/CradlePHP/Cradle/wiki/2.11.-Reference:-Schema-Format-Types)
 
-[2.12. Reference: Schema Indexes and Relationships](https://github.com/CradlePHP/Cradle/wiki/2.12.-Reference:-Schema-Indexes-and-Relationships)
+[2.12. Reference: Indexes and Relationships](https://github.com/CradlePHP/Cradle/wiki/2.12.-Reference:-Schema-Indexes-and-Relationships)
