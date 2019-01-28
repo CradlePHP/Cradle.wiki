@@ -1,6 +1,6 @@
 [1.1 Installation](https://github.com/CradlePHP/Cradle/wiki/1.1.-Installation)
 
-### Working the Admin
+#### 2. Working the Admin
 
 [2.1. Creating a Schema](https://github.com/CradlePHP/Cradle/wiki/2.1.-Creating-a-Schema)
 
