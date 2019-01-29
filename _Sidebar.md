@@ -26,7 +26,7 @@
 
 [2.11. REF: Format Types](https://github.com/CradlePHP/Cradle/wiki/2.11.-Reference:-Schema-Format-Types)
 
-[2.12. REF: Indexes and Relationships](2.12.-Reference:-Schema-Indexes-and-Relationships)
+[2.12. REF: Indexes and Relationships](./2.12.-Reference:-Schema-Indexes-and-Relationships)
 
 #### 3. Server Operations
 
