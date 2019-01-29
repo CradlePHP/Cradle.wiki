@@ -24,7 +24,7 @@
 
 [2.10. REF: Validation Types](https://github.com/CradlePHP/Cradle/wiki/2.10.-Reference:-Schema-Validation-Types)
 
-[2.11. REF: Format Types](https://github.com/CradlePHP/Cradle/wiki/2.11.-Reference:-Schema-Format-Types)
+[2.11. REF: Format Types](./2.11.-Reference:-Schema-Format-Types)
 
 [2.12. REF: Indexes and Relationships](./2.12.-Reference:-Schema-Indexes-and-Relationships)
 
