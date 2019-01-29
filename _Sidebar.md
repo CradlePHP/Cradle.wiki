@@ -36,7 +36,7 @@
 
 [3.3. Setting up the Queue](./3.3.-Setting-up-the-Queue)
 
-[3.4. Working with Files](./3.4.-Working with-Files)
+[3.4. Working with Files](./3.4.-Working-with-Files)
 
 [3.5. Setting up the Cache](./3.5.-Setting-up-the-Cache)
 
