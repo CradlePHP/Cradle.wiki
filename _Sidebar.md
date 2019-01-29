@@ -1,28 +1,28 @@
 #### 1. Getting Started
 
-[1.1 Installation](https://github.com/CradlePHP/Cradle/wiki/1.1.-Installation)
+[1.1 Installation](./1.1.-Installation)
 
 #### 2. Working the Admin
 
-[2.1. Creating a Schema](https://github.com/CradlePHP/Cradle/wiki/2.1.-Creating-a-Schema)
+[2.1. Creating a Schema](./2.1.-Creating-a-Schema)
 
-[2.2. Populating Models](https://github.com/CradlePHP/Cradle/wiki/2.2.-Populating-Models)
+[2.2. Populating Models](./2.2.-Populating-Models)
 
-[2.3. Working with Relations](https://github.com/CradlePHP/Cradle/wiki/2.3.-Working-With-Relations)
+[2.3. Working with Relations](./2.3.-Working-With-Relations)
 
-[2.4. Adding Menu Items](https://github.com/CradlePHP/Cradle/wiki/2.4.-Adding-Menu-Items)
+[2.4. Adding Menu Items](./2.4.-Adding-Menu-Items)
 
-[2.5. Roles & Permissions](https://github.com/CradlePHP/Cradle/wiki/2.5.-Roles-&-Permissions)
+[2.5. Roles & Permissions](./2.5.-Roles-&-Permissions)
 
-[2.6. Creating a Fieldset](https://github.com/CradlePHP/Cradle/wiki/2.6.-Creating-a-Fieldset)
+[2.6. Creating a Fieldset](./2.6.-Creating-a-Fieldset)
 
-[2.7. Monitoring Changes](https://github.com/CradlePHP/Cradle/wiki/2.7.-Monitoring-Changes)
+[2.7. Monitoring Changes](./2.7.-Monitoring-Changes)
 
-[2.8. Setting up the API](https://github.com/CradlePHP/Cradle/wiki/2.8.-Setting-Up-The-API)
+[2.8. Setting up the API](./2.8.-Setting-Up-The-API)
 
-[2.9. REF: Field Types](https://github.com/CradlePHP/Cradle/wiki/2.9.-Reference:-Schema-Field-Types)
+[2.9. REF: Field Types](./2.9.-Reference:-Schema-Field-Types)
 
-[2.10. REF: Validation Types](https://github.com/CradlePHP/Cradle/wiki/2.10.-Reference:-Schema-Validation-Types)
+[2.10. REF: Validation Types](./2.10.-Reference:-Schema-Validation-Types)
 
 [2.11. REF: Format Types](./2.11.-Reference:-Schema-Format-Types)
 
@@ -30,3 +30,20 @@
 
 #### 3. Server Operations
 
+[3.1. Services & Settings](./3.1.-Services-&-Settings)
+
+[3.2. Setting up the Email](./3.2.-Setting-up-the-Email)
+
+[3.3. Setting up the Queue](./3.3.-Setting-up-the-Queue)
+
+[3.4. Working with Files](./3.4.-Working with-Files)
+
+[3.5. Setting up the Cache](./3.5.-Setting-up-the-Cache)
+
+[3.6. Setting up the Index](./3.6.-Setting-up-the-Index)
+
+[3.7. Setting up Docker](./3.7.-Setting-up-Docker)
+
+[3.8. Deploying a Project](./3.8.-Deploying-a-Project)
+
+[3.9. Reference: Cradle on Shared Hosts](./3.9.-Reference:-Cradle-on-Shared-Hosts)
