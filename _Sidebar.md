@@ -46,4 +46,4 @@
 
 [3.8. Deploying a Project](./3.8.-Deploying-a-Project)
 
-[3.9. REF: Cradle on Shared Hosts](./3.9.-Reference:-Cradle-on-Shared-Hosts)
+[3.9. REF: Shared Hosts](./3.9.-Reference:-Cradle-on-Shared-Hosts)
