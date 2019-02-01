@@ -1,13 +1,3 @@
----
-layout: documentation
-class: page-docs page-docs-notes-license
-title:  "MIT Licence - Notes - Cradle"
-description: "Cradle's MIT License"
-menu_title: MIT Licence
-menu:
-  readme: README
----
-
 MIT License
 
 Copyright (c) 2016 CradlePHP

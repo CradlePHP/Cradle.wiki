@@ -1,15 +1,3 @@
----
-layout: documentation
-class: page-docs page-docs-notes-upgrading
-title:  "Upgrading Guide - Notes - Cradle"
-description: "Upgrading guide"
-menu_title: Upgrading Guide
-menu:
-  v2: From 1.0 to 2.0
----
-
-# Upgrading Guide
-
 The following guide will help you upgrade from your existing projects from
 version to version.
 

@@ -1,16 +1,3 @@
----
-layout: documentation
-class: page-docs page-docs-notes-changelog
-title:  "Changelog - Notes - Cradle"
-description: "The official Cradle changelog"
-menu_title: Changelog
-menu:
-  2018-02: February 2018
-  2018-03: March 2018
-  2018-04: April 2018
----
-# Changelog
-
 The following describes all the major changes in Cradle
 
  - [February 2018](#2018-02)
